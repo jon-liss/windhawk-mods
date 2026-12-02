@@ -23,6 +23,11 @@ This mod limits the peek to the monitor the hovered window is on. That monitor
 shows the desktop with the window at its real position and size; every other
 monitor stays exactly as it was.
 
+**Keep Windows' Peek turned on.** The mod replaces Windows' Peek rather than
+adding a second one: it uses Windows' Peek as the trigger and swaps in its own,
+so you never see the all-monitor version. If hovering a thumbnail does nothing,
+run `SystemPropertiesPerformance.exe` and check **Enable Peek**.
+
 ## Settings
 
 - **Transition**: fade, fade + zoom (the window grows into place), or instant.
